@@ -1,0 +1,8 @@
+signature.png
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+notes.pdf
